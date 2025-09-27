@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A woman with beautiful eyelashes, in a clean, modern salon setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1581389042184-bfc74c8af48e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxleWVsYXNoZXMlMjBzYWxvbnxlbnwwfHx8fDE3NTg5ODc3OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "eyelashes salon"
+    },
+    {
+      "id": "service-classic",
+      "description": "Close up of classic eyelash extensions.",
+      "imageUrl": "https://images.unsplash.com/photo-1660939699702-ffeb1367f8fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjbGFzc2ljJTIwZXllbGFzaGVzfGVufDB8fHx8MTc1ODk4Nzc5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classic eyelashes"
+    },
+    {
+      "id": "service-volume",
+      "description": "Close up of volume eyelash extensions.",
+      "imageUrl": "https://images.unsplash.com/photo-1720517252615-83eed7b96fa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx2b2x1bWUlMjBleWVsYXNoZXN8ZW58MHx8fHwxNzU4OTg3NzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "volume eyelashes"
+    },
+    {
+      "id": "service-hybrid",
+      "description": "Close up of hybrid eyelash extensions.",
+      "imageUrl": "https://images.unsplash.com/photo-1730226995154-efe9e13db300?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoeWJyaWQlMjBleWVsYXNoZXN8ZW58MHx8fHwxNzU4OTg3NzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hybrid eyelashes"
+    },
+    {
+      "id": "service-lift",
+      "description": "Image showing the result of a lash lift.",
+      "imageUrl": "https://images.unsplash.com/photo-1636051682804-f5c9e957a158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsYXNoJTIwbGlmdHxlbnwwfHx8fDE3NTg5ODc3OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lash lift"
+    },
+    {
+      "id": "service-tint",
+      "description": "Image showing the result of a lash tint.",
+      "imageUrl": "https://images.unsplash.com/photo-1708627193049-4df0693e9a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGFzaCUyMHRpbnR8ZW58MHx8fHwxNzU4OTg3NzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lash tint"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Avatar for a female client.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg5NzM0NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Avatar for another female client.",
+      "imageUrl": "https://images.unsplash.com/photo-1692736475357-7c18bfbb808b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU4OTgzNjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Avatar for a third female client.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMGZhY2V8ZW58MHx8fHwxNzU4OTg2MTY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman face"
+    },
+    {
+      "id": "avatar-4",
+      "description": "Avatar for a fourth female client.",
+      "imageUrl": "https://images.unsplash.com/photo-1484863137850-59afcfe05386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBzbWlsaW5nfGVufDB8fHx8MTc1ODkwMDczMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "qr-code",
+      "description": "Placeholder for a QR code.",
+      "imageUrl": "https://images.unsplash.com/photo-1550482781-48d477e61c72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxxciUyMGNvZGV8ZW58MHx8fHwxNzU4OTg3NzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "qr code"
+    }
+  ]
 }
